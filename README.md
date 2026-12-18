@@ -2,7 +2,7 @@
 
 ### Blake Muir
 
-Infrastructure lead who builds and manages multi-cloud architecture under ISO 27001, 9001 and 42001. Ex VFX artist. The weird projects get written up on the blog, including the ones that blew up.
+Infrastructure lead | Multi-cloud architecture under ISO 27001, 9001 and 42001. Ex-VFX compositor. Meat popsicle. 
 
 <br clear="left">
 
