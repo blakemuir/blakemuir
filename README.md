@@ -1,4 +1,4 @@
-<img src="avatar.jpg" width="96" align="left" style="border-radius:50%; margin-right:16px">
+
 
 ### Infra Lead under ISO 27001, 9001 and 42001. Ex VFX Compositor. Meat Popsicle.
 
